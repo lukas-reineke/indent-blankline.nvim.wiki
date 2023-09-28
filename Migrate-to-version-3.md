@@ -24,12 +24,9 @@ For all others, please see `:help ibl.config`
 
 ## Highlights
 
-There are no more pre-defined highlight groups like `IndentBlanklineChar` in version 3.
-Instead, pass the name of the highlight group, or groups, in the setup
-function.
+The name of the highlight groups changed, please take a look at `:help ibl.highlights`
 
-See:
-
+See also:
 -   `:help ibl.config.indent.highlight`
 -   `:help ibl.config.whitespace.highlight`
 -   `:help ibl.config.scope.highlight`
