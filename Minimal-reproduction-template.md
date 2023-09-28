@@ -19,6 +19,16 @@ require("lazy").setup ({
             require("ibl").setup {}
         end,
     },
+    -- uncomment this if the problem is related to scope
+    -- {
+    --     "nvim-treesitter/nvim-treesitter",
+    --     build = ":TSUpdate",
+    --     config = function()
+    --         require("nvim-treesitter.configs").setup {
+    --             ensure_installed = { "rust" }, -- change this to the language you use
+    --         }
+    --     end,
+    -- },
 }, { root = "/tmp/lazy" })
 ```
 
