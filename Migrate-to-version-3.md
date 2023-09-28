@@ -5,8 +5,13 @@ open an issue.
 ## Configuration variables
 
 There are no more global configuration variables. All configuration is done
-through the setup function `:help ibl.setup()`. Buffer local settings can be
-done with `:help ibl.setup_buffer()`.
+through the setup function, and the main entry point for it has changed to `ibl`, see `:help ibl.setup()`. Buffer local settings can be done with `:help ibl.setup_buffer()`.
+
+If you are using [lazy.nvim](https://github.com/folke/lazy.nvim), add `main = "ibl"` to the plugin definition for the new entry point.
+
+```lua
+{ "lukas-reineke/indent-blankline.nvim", main = "ibl", opts = {} }
+```
 
 Some important variables:
 
