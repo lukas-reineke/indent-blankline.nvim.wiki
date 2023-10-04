@@ -34,3 +34,7 @@ See also:
 ## Commands
 
 All command names have changed, please take a look at `:help ibl.commands`
+
+## Tab characters and `list`
+
+The behavior of tabs when `list` is set is different from version 2. Indent-blankline now tries to be more conservative, and uses `:help lcs-tab` for the tab character if `:help list` is set. You can change the character with `:help ibl.config.indent.tab_char`
